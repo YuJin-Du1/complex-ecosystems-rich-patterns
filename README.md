@@ -70,6 +70,8 @@ record will be created for version 1.0.2.
 
 Repository: <https://github.com/YuJin-Du1/complex-ecosystems-rich-patterns>
 
+Archived release: <https://doi.org/10.5281/zenodo.24774040>
+
 ## License
 
 The source code is released under the MIT License. See `LICENSE`.
