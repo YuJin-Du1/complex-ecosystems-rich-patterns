@@ -1,7 +1,5 @@
 # Data Availability Statement
 
-Replace the DOI placeholder after the Zenodo record is published.
-
 ```latex
 \section*{Data Availability}
 
@@ -18,5 +16,5 @@ Y. Du,
 \newblock \emph{Coupling-strength tolerance of complex ecosystems:
 numerical codes and figure-generation scripts},
 \newblock Version 1.0.2, [Software], Zenodo (2026),
-\newblock \url{https://doi.org/10.5281/zenodo.XXXXXXX}.
+\newblock \url{https://doi.org/10.5281/zenodo.24774040}.
 ```
