@@ -10,6 +10,8 @@ version: "1.0.2"
 date-released: "2026-12-03"
 license: "MIT"
 repository-code: "https://github.com/YuJin-Du1/complex-ecosystems-rich-patterns"
+doi: "10.5281/zenodo.24774040"
+url: "https://doi.org/10.5281/zenodo.24774040"
 keywords:
   - "ecological networks"
   - "time delays"
