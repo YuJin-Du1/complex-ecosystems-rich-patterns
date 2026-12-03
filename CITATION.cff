@@ -6,9 +6,10 @@ authors:
   - family-names: "Du"
     given-names: "Yujin"
     affiliation: "Tianjin University"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-03"
 license: "MIT"
+repository-code: "https://github.com/YuJin-Du1/complex-ecosystems-rich-patterns"
 keywords:
   - "ecological networks"
   - "time delays"
