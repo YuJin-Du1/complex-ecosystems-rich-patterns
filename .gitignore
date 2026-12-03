@@ -1,0 +1,19 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+slprj/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Third-party source figure used only for presentation comparison
+pdf_svg图片/PNAS.pdf

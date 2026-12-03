@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article and this archived software release."
+title: "Coupling-strength tolerance of complex ecosystems: numerical codes and figure-generation scripts"
+abstract: "Numerical code for stability regions of delayed ecological networks with self-delays, interaction delays, and distributed delay kernels."
+authors:
+  - family-names: "Du"
+    given-names: "Yujin"
+    affiliation: "Tianjin University"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: "MIT"
+keywords:
+  - "ecological networks"
+  - "time delays"
+  - "stability regions"
+  - "random matrices"
+  - "numerical simulations"

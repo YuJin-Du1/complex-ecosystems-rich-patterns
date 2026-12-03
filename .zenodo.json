@@ -1,0 +1,21 @@
+{
+  "title": "Coupling-strength tolerance of complex ecosystems: numerical codes and figure-generation scripts",
+  "description": "Numerical code and parameter files used to generate the stability-region results and figures in the associated manuscript on delayed ecological networks.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Du, Yujin",
+      "affiliation": "Tianjin University"
+    }
+  ],
+  "keywords": [
+    "ecological networks",
+    "time delays",
+    "stability regions",
+    "random matrices",
+    "numerical simulations"
+  ]
+}
