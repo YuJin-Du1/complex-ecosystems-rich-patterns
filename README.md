@@ -66,7 +66,9 @@ as `abmu`, `abtau`, `Dmu`, `tau_star`, `gamma`, and `exponential`.
 ## Citation
 
 Citation metadata is provided in `CITATION.cff`. A version-specific Zenodo
-DOI will be added after the public archival release is created.
+record will be created for version 1.0.1.
+
+Repository: <https://github.com/YuJin-Du1/complex-ecosystems-rich-patterns>
 
 ## License
 
